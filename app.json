@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Şakül",
+    "slug": "sakul",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#1b2fd6",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.sakul.metraj",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleDevelopmentRegion": "tr",
+        "NSCameraUsageDescription": "Şantiye fotoğrafı veya firma logosu eklemek için kamera kullanılır.",
+        "NSPhotoLibraryUsageDescription": "Şantiye fotoğrafı veya firma logosu seçmek için fotoğraflarınıza erişilir."
+      }
+    },
+    "android": {
+      "package": "com.sakul.metraj",
+      "adaptiveIcon": {
+        "backgroundColor": "#1b2fd6",
+        "foregroundImage": "./assets/android-icon.png"
+      },
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.CAMERA"
+      ]
+    },
+    "plugins": [
+      ["expo-splash-screen", { "backgroundColor": "#1b2fd6", "image": "./assets/splash.png", "imageWidth": 120 }],
+      "expo-sharing"
+    ]
+  }
+}
