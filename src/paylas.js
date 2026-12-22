@@ -7,15 +7,21 @@ const temiz = (ad) => String(ad).replace(/[\\/:*?"<>|\s]+/g, '_').slice(0, 80) |
 
 export const kopyala = (metin) => Clipboard.setStringAsync(metin);
 
-// Excel'in açtığı CSV veya yedek/fiyat (JSON) dosyası
-export async function dosyaPaylas(ad, icerik) {
+const TUR = {
+  json: ['application/json', 'public.json'],
+  csv: ['text/csv', 'public.comma-separated-values-text'],
+  xlsx: ['application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'org.openxmlformats.spreadsheetml.sheet'],
+  ifc: ['application/octet-stream', 'public.data'],
+};
+
+// Metin (yedek, CSV, IFC) veya base64 olarak gelen dosyayı (Excel) paylaşır
+export async function dosyaPaylas(ad, icerik, b64) {
   const f = new File(Paths.cache, temiz(ad));
   if (f.exists) f.delete();
   f.create();
-  await f.write(icerik);
-  await Sharing.shareAsync(f.uri, /\.json$/.test(ad)
-    ? { mimeType: 'application/json', UTI: 'public.json', dialogTitle: 'Dosyayı kaydet' }
-    : { mimeType: 'text/csv', UTI: 'public.comma-separated-values-text', dialogTitle: 'Paylaş' });
+  await f.write(b64 ? Uint8Array.from(atob(b64), (c) => c.charCodeAt(0)) : icerik);
+  const [mimeType, UTI] = TUR[ad.split('.').pop()] || TUR.ifc;
+  await Sharing.shareAsync(f.uri, { mimeType, UTI, dialogTitle: 'Dosyayı paylaş' });
 }
 
 export async function pdfPaylas(ad, html) {

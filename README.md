@@ -3,6 +3,7 @@
 iPhone ve Android uygulaması (Expo 58). İnternetsiz çalışır, projeler ve fotoğraflar telefonda saklanır, sunucusu yoktur. Yalnız “Fiyatları güncelle” düğmesi internet kullanır.
 
 - `web/` uygulamanın ekranları ve hesapları. Değiştirince `npm run web` çalıştırın.
+- `web/oku.js` çizimden okuma (donatı, hasır, beton, duvar, minha, mahal), Excel ve IFC yazma.
 - `App.js`, `src/` telefon tarafı: alt menü, kayıt, PDF, Excel, kopyalama.
 - `docs/` mağazaların istediği gizlilik, KVKK ve koşullar sayfaları (uygulamanın içinde de var).
 
@@ -41,5 +42,5 @@ Paket adı `com.sakul.metraj`. İlk mağaza yüklemesinden sonra değiştirileme
 - Ad: `Şakül: Metraj ve Maliyet`, alt başlık: `İnşaat metraj hesaplama`, kategori: İş
 - Anahtar kelimeler: `metraj,inşaat,maliyet,keşif,sıva,beton,demir,kalıp,müteahhit,teklif,poz,hakediş`
 - App Privacy: **Veri toplanmıyor**
-- İnceleme notu: Üyelik gerekmez. Uygulama internetsiz çalışır (yalnız isteğe bağlı fiyat listesi indirilir); hesaplama, DXF/IFC inceleme, PDF teklif ve Excel paylaşımı telefonda yapılır.
+- İnceleme notu: Üyelik gerekmez. Uygulama internetsiz çalışır (yalnız isteğe bağlı fiyat listesi indirilir); hesaplama, DXF çizimden metraj okuma, IFC inceleme, PDF ve Excel raporları telefonda yapılır.
 - Gizlilik adresi: mağazaya gönderirken herkese açık bir bağlantı gerekir (`docs/gizlilik.html` metni)

@@ -18,8 +18,8 @@ const MAVI = '#1b2fd6';
 
 const SEKMELER = [
   { k: 'ana', ad: 'Ana sayfa', d: 'M4 11 12 4l8 7v9H4zM10 20v-6h4v6' },
-  { k: 'projeler', ad: 'Projeler', d: 'M3 6h7l2 3h9v11H3z' },
-  { k: 'maliyet', ad: 'Maliyet', d: 'M4 20V11h4v9M10 20V4h4v16M16 20v-6h4v6' },
+  { k: 'oku', ad: 'Çizim', d: 'M3 5h18v13H3zM7 10h6M7 14h9' },
+  { k: 'rapor', ad: 'Raporlar', d: 'M5 3h10l4 4v14H5zM9 17v-3M12 17v-6M15 17v-4' },
   { k: 'ayar', ad: 'Ayarlar', d: 'M4 7h9m4 0h3M4 17h3m4 0h9', c: [[15, 7], [9, 17]] },
 ];
 
@@ -83,7 +83,7 @@ function Ekran() {
             await kopyala(m.v);
             break;
           case 'file':
-            await dosyaPaylas(m.name, m.v);
+            await dosyaPaylas(m.name, m.v, m.b64);
             break;
           case 'pdf':
             await pdfPaylas(m.name, m.v);
