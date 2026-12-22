@@ -42,4 +42,4 @@ Paket adı `com.sakul.metraj`. İlk mağaza yüklemesinden sonra değiştirileme
 - Anahtar kelimeler: `metraj,inşaat,maliyet,keşif,sıva,beton,demir,kalıp,müteahhit,teklif,poz,hakediş`
 - App Privacy: **Veri toplanmıyor**
 - İnceleme notu: Üyelik gerekmez. Uygulama internetsiz çalışır (yalnız isteğe bağlı fiyat listesi indirilir); hesaplama, DXF/IFC inceleme, PDF teklif ve Excel paylaşımı telefonda yapılır.
-- Gizlilik adresi: GitHub Pages açıldıktan sonra `https://fztg2h6ztt-debug.github.io/sakul/gizlilik.html`
+- Gizlilik adresi: GitHub Pages açıldıktan sonra `https://fztg2h6ztt-debug.github.io/Sakul/gizlilik.html`

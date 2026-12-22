@@ -1,5 +1,5 @@
 // Güncel fiyat listesi. Dosya: docs/fiyat.json (GitHub Pages ile yayınlanır)
-export const FIYAT_ADRESI = 'https://fztg2h6ztt-debug.github.io/sakul/fiyat.json';
+export const FIYAT_ADRESI = 'https://fztg2h6ztt-debug.github.io/Sakul/fiyat.json';
 
 export async function fiyatIndir() {
   const dur = new AbortController();
