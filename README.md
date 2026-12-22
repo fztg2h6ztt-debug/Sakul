@@ -4,11 +4,11 @@ iPhone ve Android uygulaması (Expo 58). İnternetsiz çalışır, projeler ve f
 
 - `web/` uygulamanın ekranları ve hesapları. Değiştirince `npm run web` çalıştırın.
 - `App.js`, `src/` telefon tarafı: alt menü, kayıt, PDF, Excel, kopyalama.
-- `docs/` mağazaların istediği gizlilik, KVKK ve koşullar sayfaları (GitHub Pages ile yayınlanır).
+- `docs/` mağazaların istediği gizlilik, KVKK ve koşullar sayfaları (uygulamanın içinde de var).
 
 ## Aylık fiyat listesi
 
-`docs/fiyat.json` dosyasındaki `surum` (örn. `2027-01`), `ad` ve fiyatları değiştirip GitHub'a yükleyin. Kullanıcılar “Fiyatları güncelle” düğmesiyle yeni listeyi alır, mağaza güncellemesi gerekmez. Mağazaya göndermeden önce GitHub Pages açık olmalıdır (kaynak: `main`, klasör: `/docs`); adres `src/fiyat.js` içindedir.
+`docs/fiyat.json` dosyasındaki `surum` (örn. `2027-01`), `ad` ve fiyatları değiştirip GitHub'a yükleyin. Kullanıcılar “Fiyatları güncelle” düğmesiyle yeni listeyi alır, mağaza güncellemesi gerekmez. Depo Public kalmalı ve adı değişmemelidir; adres `src/fiyat.js` içindedir.
 
 ## Telefona kurma (Mac, Terminal)
 
@@ -42,4 +42,4 @@ Paket adı `com.sakul.metraj`. İlk mağaza yüklemesinden sonra değiştirileme
 - Anahtar kelimeler: `metraj,inşaat,maliyet,keşif,sıva,beton,demir,kalıp,müteahhit,teklif,poz,hakediş`
 - App Privacy: **Veri toplanmıyor**
 - İnceleme notu: Üyelik gerekmez. Uygulama internetsiz çalışır (yalnız isteğe bağlı fiyat listesi indirilir); hesaplama, DXF/IFC inceleme, PDF teklif ve Excel paylaşımı telefonda yapılır.
-- Gizlilik adresi: GitHub Pages açıldıktan sonra `https://fztg2h6ztt-debug.github.io/Sakul/gizlilik.html`
+- Gizlilik adresi: mağazaya gönderirken herkese açık bir bağlantı gerekir (`docs/gizlilik.html` metni)
